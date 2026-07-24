@@ -31,10 +31,7 @@ The study examines access and egress catchment areas to the light rail system in
 
 ## Data Availability
 
-The Montréal Mobility Survey data used in this study are available at (links will be added later).
-
-
-Place the downloaded file in `input/`:
+The Montréal Mobility Survey data used in this study are available in `input/`:
 
 ```text
 input/
